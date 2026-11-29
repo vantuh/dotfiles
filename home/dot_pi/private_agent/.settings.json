@@ -30,7 +30,8 @@
     "kiro-acp/claude-opus-5.5",
     "kiro-acp/auto",
     "kiro-acp/claude-haiku-4.5",
-    "local/inkling-2-mini-sq-10"
+    "local/inkling-2-mini-sq-10",
+    "local/inkling-2-mini-gsq-rco-iq3_s"
   ],
   "defaultThinkingLevel": "medium",
   "showHardwareCursor": true,
