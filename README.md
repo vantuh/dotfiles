@@ -16,6 +16,7 @@ one-to-one to `$HOME` using chezmoi's source-state naming:
 | `home/dot_config/llama-swap` | `~/.config/llama-swap` (WSL) |
 | `home/dot_config/ghostty` | `~/.config/ghostty` (macOS) |
 | `home/dot_config/lazygit` | `~/.config/lazygit` |
+| `home/dot_config/pi/server/default/keybindings.json` | `~/.config/pi/server/default/keybindings.json` (Pi Roam keys: one `Cmd+A` prefix; read live, never written by Pi Roam) |
 | `home/dot_local/bin` | `~/.local/bin` |
 | `home/dot_pi/private_agent` | `~/.pi/agent` |
 | `home/dot_omp/private_agent` | `~/.omp/agent` (`0700`) |

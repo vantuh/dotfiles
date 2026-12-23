@@ -1,0 +1,35 @@
+{
+	// Один префікс: Cmd+A (Ctrl+A не на Mac), далі одна клавіша.
+	// Вбудований префікс панелей Cmd+; прибрано, його команди перенесено сюди.
+
+	// t: термінал (vantuh.terminal-keys), новий, якщо немає живого
+	"vantuh.terminal-keys.terminal": { "add": ["mod+a t"] },
+	// g: панель Changes (vantuh.changes-key)
+	"vantuh.changes-key.open": { "add": ["mod+a g"] },
+	// n: нова сесія (pi.coding): стартовий екран у поточному проєкті
+	"pi.coding.new-session": { "add": ["mod+a n"] },
+	// k: меню команд (Cmd+K теж лишається)
+	"pi.commands.open": { "add": ["mod+a k"] },
+
+	// Панелі (pi.layout): стрілки — фокус, Shift+стрілки — перенести панель
+	"pi.layout.focus-left": { "add": ["mod+a left"], "remove": ["mod+; left"] },
+	"pi.layout.focus-right": { "add": ["mod+a right"], "remove": ["mod+; right"] },
+	"pi.layout.focus-up": { "add": ["mod+a up"], "remove": ["mod+; up"] },
+	"pi.layout.focus-down": { "add": ["mod+a down"], "remove": ["mod+; down"] },
+	"pi.layout.move-left": { "add": ["mod+a shift+left"], "remove": ["mod+; shift+left"] },
+	"pi.layout.move-right": { "add": ["mod+a shift+right"], "remove": ["mod+; shift+right"] },
+	"pi.layout.move-up": { "add": ["mod+a shift+up"], "remove": ["mod+; shift+up"] },
+	"pi.layout.move-down": { "add": ["mod+a shift+down"], "remove": ["mod+; shift+down"] },
+	// \ і -: розділити праворуч і вниз; w: закрити; z: на весь екран; [ і ]: вкладки
+	"pi.layout.split-right": { "add": ["mod+a \\"], "remove": ["mod+; \\"] },
+	"pi.layout.split-down": { "add": ["mod+a -"], "remove": ["mod+; -"] },
+	"pi.layout.close": { "add": ["mod+a w"], "remove": ["mod+; w"] },
+	"pi.layout.zoom": { "add": ["mod+a z"], "remove": ["mod+; z"] },
+	"pi.layout.previous-tab": { "add": ["mod+a ["], "remove": ["mod+; ["] },
+	"pi.layout.next-tab": { "add": ["mod+a ]"], "remove": ["mod+; ]"] },
+	// 1…9: вкладка за номером
+	"pi.layout.tab": {
+		"add": [{ "key": "mod+a 1", "args": 1 }, { "key": "mod+a 2", "args": 2 }, { "key": "mod+a 3", "args": 3 }, { "key": "mod+a 4", "args": 4 }, { "key": "mod+a 5", "args": 5 }, { "key": "mod+a 6", "args": 6 }, { "key": "mod+a 7", "args": 7 }, { "key": "mod+a 8", "args": 8 }, { "key": "mod+a 9", "args": 9 }],
+		"remove": ["mod+; 1", "mod+; 2", "mod+; 3", "mod+; 4", "mod+; 5", "mod+; 6", "mod+; 7", "mod+; 8", "mod+; 9"],
+	},
+}
