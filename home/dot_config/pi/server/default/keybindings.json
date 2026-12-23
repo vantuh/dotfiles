@@ -12,6 +12,8 @@
 	"pi.commands.open": { "add": ["mod+a k"] },
 	// s: курсор по сесіях у сайдбарі (vantuh.rail-keys): стрілки, Enter — у ввід, Esc — назад
 	"vantuh.rail-keys.cursor": { "add": ["mod+a s"] },
+	// h: домашня сторінка (pi.chrome.home)
+	"pi.chrome.home": { "add": ["mod+a h"] },
 
 	// Панелі (pi.layout): стрілки — фокус, Shift+стрілки — перенести панель
 	"pi.layout.focus-left": { "add": ["mod+a left"], "remove": ["mod+; left"] },
