@@ -15,6 +15,9 @@
 	// h: домашня сторінка (pi.chrome.home)
 	"pi.chrome.home": { "add": ["mod+a h"] },
 
+	// Зупинка агента тільки кнопкою Stop: Esc у полі вводу більше не зупиняє
+	"pi.transcript.stop": { "remove": ["escape"] },
+
 	// Панелі (pi.layout): стрілки — фокус, Shift+стрілки — перенести панель
 	"pi.layout.focus-left": { "add": ["mod+a left"], "remove": ["mod+; left"] },
 	"pi.layout.focus-right": { "add": ["mod+a right"], "remove": ["mod+; right"] },
